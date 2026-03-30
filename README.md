@@ -1,70 +1,101 @@
-# Getting Started with Create React App
+# API Dashboard in React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Project Title
+Responsive API Dashboard using React JS
 
-## Available Scripts
+## 📖 Project Description
+This project is a responsive API Dashboard built with React JS and Axios. It fetches data from a public API and displays it dynamically in a clean, responsive table/card layout. The dashboard handles loading states, error states, and ensures data is readable across desktop, tablet, and mobile devices.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🛠️ Technologies Used
+- React JS  
+- Axios  
+- JavaScript (ES6)  
+- CSS3  
+- Responsive Design (Flexbox/Grid & Media Queries)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
+- Fetch data from a public API using Axios  
+- Dynamic rendering of API data  
+- Loading and error handling  
+- Responsive design for all devices  
+- Table layout on desktop/tablet  
+- Card-style layout on mobile screens  
+- Clean and modern UI with hover effects  
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📋 Requirements Implemented
+- Fetch API data using `useEffect`  
+- Display data in a table for desktop and cards for mobile  
+- Handle loading and error states gracefully  
+- Responsive layout with media queries  
+- Proper mapping of API fields to table/card columns  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🎯 Learning Outcomes
+- Integration of Axios in React for API calls  
+- Understanding `useEffect` lifecycle hook  
+- Asynchronous data handling in React  
+- Responsive UI design for multiple screen sizes  
+- Conditional rendering for loading and error states  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📁 Project Structure
 
-### `npm run eject`
+src/
+│
+├── App.js
+├── Dashboard.js
+├── App.css
+└── index.js
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Installation & Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Clone the repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+git clone https://github.com/QSBalouch/api_dashboard.git
 
-## Learn More
+2. Navigate to project folder
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+cd api_dashboard
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Install dependencies
 
-### Code Splitting
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Start the development server
 
-### Analyzing the Bundle Size
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+5. Open browser and visit
 
-### Making a Progressive Web App
+http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🔧 Functionality
+- **Loading State:** Displays “Loading…” while API fetch is in progress  
+- **Error State:** Displays error message if API call fails  
+- **Dynamic Data:** Data is fetched and rendered automatically  
+- **Responsive Layout:** Data adapts to screen size  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🎨 UI Features
+- Modern gradient background  
+- Clean typography and spacing  
+- Hover effect for table rows  
+- Cards on mobile with shadows and rounded corners  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📌 Conclusion
+This project demonstrates how to build a responsive, API-driven dashboard using React, Axios, and CSS. It emphasizes responsive design, asynchronous data handling, and clean UI rendering.
